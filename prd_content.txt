@@ -1,0 +1,106 @@
+﻿📄 PRODUCT REQUIREMENTS DOCUMENT (PRD)
+1. Product Name
+Mystic Parrot – Interactive Tarot Experience
+________________________________________
+2. Product Vision
+Mystic Parrot is an immersive, animated tarot-reading web application that transforms traditional tarot into a cinematic, magical, and interactive experience. The product blends storytelling, animation, and AI-generated interpretations to create a personalized spiritual journey.
+The goal is to make tarot feel:
+•	Playful but elegant
+•	Premium but accessible
+•	Mystical without being cliché
+________________________________________
+3. Target Users
+Primary Audience
+•	Gen Z & young millennials (18–28)
+•	Interested in astrology, tarot, spirituality
+•	Enjoy aesthetic and interactive digital experiences
+•	Social-media-driven (shareable readings)
+Secondary Audience
+•	Casual users seeking daily insights
+•	Users interested in AI-powered personalization
+________________________________________
+4. Core Features
+4.1 Opening Cinematic Experience
+•	White minimal background
+•	Golden cage animation
+•	Colorful parrot enters scene
+•	Tarot deck appears
+•	Parrot selects and drops a card
+•	All cards flip simultaneously
+•	Deck zooms into selection screen
+Purpose: Emotional engagement and differentiation.
+________________________________________
+4.2 Card Selection System
+User can select:
+•	1 card (Quick Insight)
+•	3 cards (Past–Present–Future)
+•	5 cards (Deep Reading)
+Interaction:
+•	Hover glow effect
+•	Lift animation on click
+•	Selected cards remain
+•	Unselected cards fade out
+________________________________________
+4.3 Card Reveal
+•	3D flip animation
+•	Individual interpretation per card
+•	Upright/Reversed logic
+•	Subtle sound + gold shimmer
+________________________________________
+4.4 AI-Generated Overall Reading
+After individual readings:
+•	AI generates a combined interpretation
+•	Tone: mystical, warm, poetic but clear
+•	Context-aware (based on selected cards)
+________________________________________
+4.5 Optional Enhancements (Future Scope)
+•	Save reading as shareable image
+•	Daily tarot mode
+•	Background music toggle
+•	Voice narration
+•	User accounts & reading history
+________________________________________
+5. User Journey
+1.	User lands on homepage
+2.	Cinematic animation plays
+3.	Deck zooms forward
+4.	User selects spread type
+5.	Picks cards
+6.	Cards flip one-by-one
+7.	Individual readings displayed
+8.	Combined reading appears
+9.	Option to restart or save
+________________________________________
+6. UX Requirements
+Design Language
+•	Background: Pure white (#FFFFFF)
+•	Accent: Gold gradients
+•	Cards: Deep blue with gold detailing
+•	Typography: Elegant serif for headings, clean sans-serif for body
+Animations
+•	Smooth 60fps
+•	No lag > 200ms
+•	Sound optional (mute toggle)
+________________________________________
+7. Functional Requirements
+Feature	Requirement
+Card System	Randomized selection logic
+Orientation	50% upright, 50% reversed
+AI Reading	Dynamic combined interpretation
+Animations	Parrot intro + card flip
+Responsiveness	Mobile + Desktop support
+________________________________________
+8. Non-Functional Requirements
+•	Load time under 3 seconds
+•	Fully responsive
+•	Secure API handling
+•	No user data stored without consent
+•	Accessibility (basic ARIA support)
+________________________________________
+9. Success Metrics
+•	Average session duration
+•	Completion rate of readings
+•	Social shares
+•	Returning users
+•	Time spent per session
+

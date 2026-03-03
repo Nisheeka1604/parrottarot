@@ -1,0 +1,96 @@
+﻿📄 TECHNICAL REQUIREMENTS DOCUMENT (TRD)
+________________________________________
+1. System Architecture
+Frontend
+•	Next.js (React framework)
+•	Tailwind CSS (UI styling)
+•	Framer Motion (animations)
+•	Lottie (parrot animation)
+Backend
+•	Supabase (database + auth)
+•	OpenAI API (AI readings)
+________________________________________
+2. High-Level Architecture
+Client (Browser)
+     ↓
+Next.js Frontend
+     ↓
+API Route (Server)
+     ↓
+OpenAI API
+     ↓
+Supabase Database
+________________________________________
+3. Database Schema
+Table: cards
+Field	Type	Description
+id	integer	Primary key
+name	text	Card name
+image_url	text	Card image path
+keywords	json	Keywords array
+upright_text	text	Default upright meaning
+reversed_text	text	Default reversed meaning
+________________________________________
+Table: readings (optional future)
+Field	Type	Description
+id	uuid	Reading ID
+cards_selected	json	Selected cards
+combined_reading	text	AI output
+created_at	timestamp	Timestamp
+________________________________________
+4. Core Logic Flow
+Card Selection Algorithm
+1.	Shuffle deck array
+2.	Slice based on spread type (1, 3, or 5)
+3.	Assign random orientation:
+orientation = Math.random() > 0.5 ? "upright" : "reversed"
+________________________________________
+AI Prompt Template
+User selected the following tarot cards:
+
+1. The Sun (upright)
+2. The Tower (reversed)
+3. The Star (upright)
+
+Generate:
+- Individual interpretations
+- A combined overall reading
+
+Tone:
+Mystical, warm, empowering, clear.
+Avoid clichés.
+________________________________________
+5. Animation Implementation
+Parrot Animation
+•	Lottie JSON animation file
+•	Trigger on page load
+•	Controlled via Framer Motion timeline
+Card Flip
+CSS + Framer Motion:
+rotateY: 180deg
+transform-style: preserve-3d
+________________________________________
+6. Performance Considerations
+•	Lazy load card images
+•	Use optimized SVG for card backs
+•	Compress animation assets
+•	Edge functions for API routes
+________________________________________
+7. Security Considerations
+•	Store OpenAI key in environment variables
+•	Rate limit API calls
+•	Validate spread size before AI request
+•	No direct API calls from frontend
+________________________________________
+8. Deployment
+Recommended:
+•	Vercel (Frontend + API routes)
+•	Supabase (Database)
+•	Environment variables in Vercel dashboard
+________________________________________
+9. Future Scalability
+•	Add user accounts
+•	Add subscription model
+•	Add themed decks
+•	Add tarot marketplace (custom decks — which fits your love for custom-made things 👀)
+
